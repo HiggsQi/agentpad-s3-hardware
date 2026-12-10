@@ -1,6 +1,6 @@
 {
+  "project": "AgentPadS3_Rev2_Native",
   "drcDefaultPass": true,
-  "drcStrictPass": false,
   "errors": 0,
   "floatingPins": 0,
   "danglingWires": 0,
@@ -18,6 +18,5 @@
     "H4",
     "TP1",
     "J3"
-  ],
-  "strictAttrMatchCodeNote": "Q1/Q2/Q4 (C15127), D15 (C965802), D16 (C12624), J2 (C54582899) all have 0 warnings. Strict ATTRMATCHCODE only warns where intentional project custom footprints (SW1-13 Choc V2, LED1-21 ReverseMount) or descriptive values (U5 ESP32-S3-WROOM-1-N16R8, SW18 RKJXV122400R) differ from stock LCSC catalog metadata."
+  ]
 }

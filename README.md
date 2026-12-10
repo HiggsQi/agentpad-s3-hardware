@@ -64,7 +64,7 @@ agentpad-s3-hardware/
 │   └── easyeda-pro/                           # Native EasyEDA Pro project (AgentPadS3_Rev2_Native.epro2) & KiCad archive
 ├── manufacturing/
 │   ├── jlcpcb-kicad/                          # ⭐ Authoritative JLCPCB Gerbers ZIP, Bottom-only SMT BOM/CPL, THT/Mech BOM & layer PDF
-│   └── easyeda-pro-native/                    # EasyEDA Pro native SMT BOM/CPL & THT/Mech BOM CSVs
+│   └── easyeda-pro-native/                    # EasyEDA Pro native 4-layer ENIG Gerbers ZIP, PCB PDF, SMT BOM/CPL & THT/Mech BOM CSVs
 └── verification/
     ├── kicad_erc_report.json                  # KiCad 9 ERC report (0 errors / 0 warnings)
     ├── kicad_drc_routed.json                  # KiCad 9 DRC report (0 errors / 0 unconnected)
@@ -92,9 +92,10 @@ agentpad-s3-hardware/
      - `13×` Kailh Choc V2 switches (`PG1353`) + `1×` **Kailh Choc V2 2U PCB-Mount Stabilizer** (`Choc_v2_PCBMountStab_2u`)
      - `3.7 V 2100 mAh` LiPo pack with **2-pin JST-PH (2.0 mm) connector** (verify `+ / -` polarity against `J2` silkscreen before plugging in!).
 
-### Option B — Open Native Project Directly in EasyEDA Pro (嘉立创 EDA 专业版)
+### Option B — EasyEDA Pro Native Project & Manufacturing Pack (嘉立创 EDA 专业版)
 
-- Import [`hardware/easyeda-pro/AgentPadS3_Rev2_Native.epro2`](hardware/easyeda-pro/AgentPadS3_Rev2_Native.epro2) directly in EasyEDA Pro for visual inspection, edits, or one-click JLCPCB ordering.
+- Import [`hardware/easyeda-pro/AgentPadS3_Rev2_Native.epro2`](hardware/easyeda-pro/AgentPadS3_Rev2_Native.epro2) directly in EasyEDA Pro (`v4.1.128`, 100% native design, ENIG exposed gold area `5.16%` 2-side / `10.32%` 1-side `<= 20%`) for visual inspection, edits, or one-click JLCPCB ordering.
+- Native EasyEDA Pro manufacturing outputs are also pre-exported in [`manufacturing/easyeda-pro-native/`](manufacturing/easyeda-pro-native/): [`agentpad_s3_lceda_gerbers.zip`](manufacturing/easyeda-pro-native/agentpad_s3_lceda_gerbers.zip), [`agentpad_s3_lceda_pcb.pdf`](manufacturing/easyeda-pro-native/agentpad_s3_lceda_pcb.pdf), [`agentpad_s3_lceda_smt_bom.csv`](manufacturing/easyeda-pro-native/agentpad_s3_lceda_smt_bom.csv), [`agentpad_s3_lceda_smt_cpl.csv`](manufacturing/easyeda-pro-native/agentpad_s3_lceda_smt_cpl.csv), and [`agentpad_s3_lceda_tht_mech_bom.csv`](manufacturing/easyeda-pro-native/agentpad_s3_lceda_tht_mech_bom.csv).
 - Or open [`hardware/kicad/agentpad_s3.kicad_pro`](hardware/kicad/agentpad_s3.kicad_pro) in **KiCad 9.0+**.
 
 ---
