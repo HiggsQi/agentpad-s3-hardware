@@ -1,0 +1,12 @@
+Category,Designator,Qty,Part,Manufacturer,LCSC / Source,Notes
+THT Electronic,SW17,1,EC11E18244AU,Alps Alpine,C202365,"36-detent / 18 PPR rotary encoder with push switch (Top THT, hand solder)"
+THT Electronic,SW18,1,RKJXV122400R,Alps Alpine,C918854,"Dual-axis analog thumbstick with push switch (Top THT, hand solder)"
+SMD Sourcing Note,SW1-SW13 (Sockets),13,Kailh CPG135001S30,Kailh,C5333465,"In SMT BOM (Bottom SMD), 0 JLCPCB overseas ready stock — order via domestic LCSC / JLCPCB Pre-Order / consignment (or hand-solder)"
+Mechanical,SW1-SW13 (Switches),13,Kailh Choc V2 PG1353,Kailh,Retail / Kailh,Low-profile Choc V2 switches (snap into CPG135001S30 sockets)
+Mechanical,SW13 (Stabilizer),1,Choc_v2_PCBMountStab_2u,Kailh,Retail / Kailh,2U PCB-mount Choc V2 stabilizer (4 oval NPTH slots + dual 6.0x7.5mm cutouts)
+Mechanical,Keycaps,13,Choc V2 Keycaps (12x 1U + 1x 2U),Various,Retail,MX-stem low-profile keycaps for Choc V2
+Mechanical,SW17 Knob,1,D-shaft Rotary Knob (<= 16mm OD),Various,Retail,Max OD <= 16.0mm for clearance to SW1/U5
+Mechanical,SW18 Thumbstick Cap,1,Alps RKJXV Thumbstick Cap (OD 16-18mm),Alps / Retail,Retail,"RKJXV stem-compatible thumbstick cap (OD 16-18mm, clear of SW2/SW6/H2)"
+Mechanical,LED14-LED21 Diffuser,1,Top Perimeter Translucent Diffuser Ring / Light Pipe,Custom / 3D Print,Enclosure,Translucent polycarbonate/resin light-pipe diffuser ring above upward-firing perimeter SK6812MINI-E LEDs (LED14-LED21)
+Power,J2 Battery,1,3.7V LiPo Battery w/ JST-PH 2.0mm 2P,Various,Retail,"VERIFY POLARITY: Pin 1 (South) = +VBAT (Red), Pin 2 (North) = GND (Black)!"
+Hardware,H1-H4,4,M2 Standoffs + M2 Screws,Generic,Hardware,2.2mm PTH grounded mounting holes (4.4mm pad + 8 stitching vias; >=3.0mm Cu keepout for M2 screw head/washer)

@@ -1,0 +1,39 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T16:44:10+0800",
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "9.0.9",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/157fb14b-93d7-5545-8820-2f5f11393c6c",
+            "violations": []
+        },
+        {
+            "path": "/01_Power_USB/",
+            "uuid_path": "/157fb14b-93d7-5545-8820-2f5f11393c6c/131d5a9b-6d38-5c87-b757-50e543220ff0",
+            "violations": []
+        },
+        {
+            "path": "/02_MCU_ESP32S3/",
+            "uuid_path": "/157fb14b-93d7-5545-8820-2f5f11393c6c/ba5aaa1d-64c9-5283-ba4e-793436d88010",
+            "violations": []
+        },
+        {
+            "path": "/03_Inputs/",
+            "uuid_path": "/157fb14b-93d7-5545-8820-2f5f11393c6c/c0abc543-ceaf-57db-ae23-97ff43553e66",
+            "violations": []
+        },
+        {
+            "path": "/04_RGB_LEDs/",
+            "uuid_path": "/157fb14b-93d7-5545-8820-2f5f11393c6c/623d7a67-0087-5f78-912e-d27f9d8d70d7",
+            "violations": []
+        }
+    ],
+    "source": "agentpad_s3.kicad_sch"
+}

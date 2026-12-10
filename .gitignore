@@ -1,0 +1,16 @@
+# KiCad temp & backups
+*-backups/
+fp-info-cache
+*.lck
+*.bak
+*.kicad_prl
+_autosave-*
+
+# EasyEDA / temp
+_work_*/
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
